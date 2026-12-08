@@ -24,7 +24,7 @@
 
 ## `$ whoami`
 
-I'm a **CSE student and junior full-stack developer** with a strong interest in backend engineering.
+I'm a **junior full-stack developer** with a strong interest in backend engineering.
 
 I enjoy building web applications where I have to think beyond the UI — designing APIs, modeling databases, implementing authentication, handling business logic, and connecting everything into a working system.
 
